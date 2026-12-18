@@ -1,0 +1,8 @@
+name: my-project
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  # Pin versions once the project is running, e.g. python=3.12
+  - python
+  - r-base

@@ -1,0 +1,24 @@
+# Local-only folders: contents are ignored, the folder structure is kept.
+# The leading slash limits each rule to the root, so src/archive/ stays tracked.
+/archive/**
+/data/**
+/results/**
+/scratch/**
+/notes/**
+!**/
+!.gitkeep
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+
+# Other
+.DS_Store
+.env
